@@ -1,9 +1,11 @@
 # Scoop bucket for Arke
 
+> Portable version.
+
 [Arke](https://github.com/Koimsurai/Arke) is a file explorer for Windows that never freezes.
 
 ```powershell
-scoop bucket add arke https://github.com/Koimsurai/scoop-bucket
+scoop bucket add arke https://github.com/realwyz/scoop-arke
 scoop install arke/arke
 ```
 
